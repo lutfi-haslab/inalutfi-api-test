@@ -1,0 +1,22 @@
+{
+  "name": "inagov",
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy --minify",
+    "cf-typegen": "wrangler types --env-interface CloudflareBindings"
+  },
+  "dependencies": {
+    "@hono/swagger-ui": "^0.5.1",
+    "@hono/zod-validator": "^0.7.0",
+    "css-select": "^6.0.0",
+    "domhandler": "^5.0.3",
+    "domutils": "^3.2.2",
+    "hono": "^4.9.2",
+    "hono-openapi": "^0.4.8",
+    "htmlparser2": "^10.0.0"
+  },
+  "devDependencies": {
+    "wrangler": "^4.31.0"
+  }
+}
